@@ -5,7 +5,7 @@
 <title>Rahul Bhujbal</title>
 <meta name="claude:search" content="Personal portfolio website of Rahul Bhujbal, a data engineer working on Snowflake pipelines. The opening screen is a small working pipeline in bronze, silver and gold panels: visitors send sample orders and watch them get cleaned and totalled. Below are projects with links to their code on GitHub, expertise in performance tuning, agentic AI and data quality, a proposed approach for AI compliance checks, tools, work history, contact details, education and certifications. Also a resume site or CV page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Rahul Bhujbal Profile. Projects, tools and work history.">
+<meta name="description" content="Rahul Bhujbal builds Snowflake data pipelines. Projects, tools and work history.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#1a120c);--ink:light-dark(#1d140d,#f6efe8);--soft:light-dark(#5e5148,#c2b3a6);--line:light-dark(#d9d0c8,#46372c);--bronze:#c67c47;--silver:#cfd4d8;--gold:#f4c531;--dark:#1d140d}
@@ -27,19 +27,22 @@ a{color:inherit;text-underline-offset:4px}
 <body>
 
 <style>
-header{padding:18px max(5vw,16px) 30px}
-nav{display:flex;flex-wrap:wrap;gap:0 22px;justify-content:flex-end;font-size:16px}
-nav a{padding:10px 0;text-decoration:none}nav a:hover{text-decoration:underline}
-.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px 48px;align-items:end;margin-top:14px}
-.intro p{max-width:52ch;font-size:18px}
-@media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr)}nav{justify-content:flex-start}}
+header{padding:22px max(5vw,16px) 28px}
+.top{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+.top h1{font-size:clamp(32px,3.6vw,44px)}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{display:flex;align-items:center;min-height:44px;padding:8px 15px;border-radius:4px;background:var(--c);color:var(--dark);font-size:16px;font-weight:650;text-decoration:none}
+nav a.git{background:var(--ink);color:var(--bg)}
+nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+header p{max-width:76ch;font-size:18px;margin-top:18px}
+@media(max-width:560px){nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}nav a{justify-content:center;padding:8px 4px;font-size:15px}}
 </style>
 <header><div class="in">
-  <nav aria-label="Sections"><a href="#projects">Projects</a><a href="#expertise">Expertise</a><a href="#tools">Tools</a><a href="#experience">Experience</a><a href="https://github.com/rahul-bhujbal/Projects">GitHub</a><a href="#contact">Contact</a></nav>
-  <div class="intro">
+  <div class="top">
     <h1>Rahul Bhujbal profile</h1>
-    <p>Data engineer specialising in Snowflake, SQL and AI agents. I turn raw sales orders from systems like SAP into tables a business can rely on. Send an order through this small pipeline to see how.</p>
+    <nav aria-label="Sections"><a href="#projects" style="--c:#e6dfd8">Projects</a><a href="#expertise" style="--c:var(--bronze)">Expertise</a><a href="#tools" style="--c:var(--silver)">Tools</a><a href="#experience" style="--c:#e6dfd8">Experience</a><a class="git" href="https://github.com/rahul-bhujbal/Projects">GitHub</a><a href="#contact" style="--c:var(--gold)">Contact</a></nav>
   </div>
+  <p>Data engineer specialising in Snowflake, SQL and AI agents. I turn raw sales orders from systems like SAP into tables a business can rely on. Send an order through this small pipeline to see how.</p>
 </div></header>
 
 <style>
