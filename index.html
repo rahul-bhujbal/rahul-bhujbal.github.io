@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Rahul Bhujbal</title>
-<meta name="claude:search" content="Personal portfolio website of Rahul Bhujbal, a data engineer working on Snowflake pipelines. The opening screen is a small working pipeline in bronze, silver and gold panels: visitors send sample orders and watch them get cleaned and totalled. Below are projects with links to their code on GitHub, expertise in performance tuning, agentic AI and data quality, a proposed approach for AI compliance checks, tools, work history, contact details, education and certifications. Also a resume site or CV page.">
+<meta name="claude:search" content="Personal portfolio website of Rahul Bhujbal, a data engineer working on Snowflake pipelines. The opening screen is a small working pipeline in bronze, silver and gold panels: visitors send sample orders and watch them get cleaned and totalled. Below are projects with links to their code on GitHub, expertise in performance tuning, agentic AI and data quality, how he designs, deploys and operates AI agents, a proposed approach for AI compliance checks, tools, work history, contact details, education and certifications. Also a resume site or CV page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Rahul Bhujbal builds Snowflake data pipelines. Projects, tools and work history.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
@@ -160,6 +160,24 @@ header p{max-width:76ch;font-size:18px;margin-top:18px}
     <article><h3>Data quality</h3><p>I check that data is complete and correct at every step, not only at the end:</p>
       <ul><li>Duplicate events removed by key before each merge</li><li>Deleted records flagged and kept, not lost</li><li>Row counts and revenue compared between Oracle and Snowflake</li><li>Typical and slowest-case latency measured with SQL checks</li></ul></article>
   </div>
+</div></div>
+
+<style>
+#agents .in>p{max-width:70ch;margin-top:16px;font-size:18px}
+.stage{list-style:none;margin:36px 0 0;padding:0}
+.stage li{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:6px 40px;padding:24px 0;border-top:2px solid var(--ink)}
+.stage h3{font-size:28px;line-height:1.15}
+.stage p{font-size:18px;max-width:78ch}
+@media(max-width:640px){.stage li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div class="band" id="agents"><div class="in">
+  <h2>Agentic AI, from design to operation</h2>
+  <p>Building an agent is the first step. It also has to be safe to deploy and easy to check once people use it.</p>
+  <ol class="stage">
+    <li><h3>Design</h3><p>I define what the agent can answer, and teach it business terms, joins and metrics through a Snowflake semantic view.</p></li>
+    <li><h3>Deploy</h3><p>I put agents where people work. My Cortex sales agent runs inside a customer web portal, with access controlled by Snowflake roles.</p></li>
+    <li><h3>Operate</h3><p>Every answer can be traced to the SQL behind it. Next, I plan to log each question and score answers against a test set.</p></li>
+  </ol>
 </div></div>
 
 <style>
